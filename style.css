@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(270deg, #6a11cb, #2575fc, #6a11cb, #2575fc);
+    background-size: 800% 800%;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    animation: gradientMove 15s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    transition: background 0.3s;
+}
+
+/* ===== Keyframes untuk animasi gradient ===== */
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+/* ===== Header ===== */
+header {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.2rem;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
+/* ===== Main ===== */
+main {
+    flex: 1;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+/* ===== Section Card ===== */
+h2 {
+    margin-bottom: 1rem;
+    color: #2575fc;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    animation: wiggleGlow 3s ease-in-out infinite;
+}
+
+/* ===== Keyframes Wiggle + Glow ===== */
+@keyframes wiggleGlow {
+    0% {
+        transform: rotate(0deg) translateX(0px) translateY(0px);
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+        color: #2575fc;
+    }
+    10% {
+        transform: rotate(-2deg) translateX(-2px) translateY(-2px);
+        text-shadow: 2px 2px 6px rgba(37,117,252,0.5);
+        color: #3b6df0;
+    }
+    25% {
+        transform: rotate(2deg) translateX(2px) translateY(1px);
+        text-shadow: 3px 3px 8px rgba(37,117,252,0.7);
+        color: #6a11cb;
+    }
+    40% {
+        transform: rotate(-1deg) translateX(-1px) translateY(0px);
+        text-shadow: 2px 2px 6px rgba(37,117,252,0.5);
+        color: #3b6df0;
+    }
+    60% {
+        transform: rotate(1deg) translateX(1px) translateY(-1px);
+        text-shadow: 3px 3px 10px rgba(37,117,252,0.7);
+        color: #6a11cb;
+    }
+    80% {
+        transform: rotate(-2deg) translateX(-2px) translateY(1px);
+        text-shadow: 2px 2px 6px rgba(37,117,252,0.5);
+        color: #3b6df0;
+    }
+    100% {
+        transform: rotate(0deg) translateX(0px) translateY(0px);
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+        color: #2575fc;
+    }
+}
+
+.form-section, .data-section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    margin-bottom: 2rem;
+    transition: transform 0.3s;
+}
+
+.form-section:hover, .data-section:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== Form ===== */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+/* ===== Button ===== */
+button {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    transform: scale(1.05);
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #6a11cb;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+tr:hover {
+    background: #dbe2ff;
+}
+
+/* ===== Hapus Button ===== */
+.hapus {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.hapus:hover {
+    background: #b02a37;
+    transform: scale(1.1);
+}
+
+.hapus-semua {
+    background: #6c757d;
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: rgba(255,255,255,0.2);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 18px;
+    color: white;
+    backdrop-filter: blur(10px);
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
